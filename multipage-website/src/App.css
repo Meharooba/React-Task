@@ -1,0 +1,43 @@
+/* Navigation Bar */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  background-color: #222;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #f0a500;
+}
+
+/* Active Navigation Link */
+nav a.active {
+  color: #f0a500;
+  border-bottom: 2px solid #f0a500;
+  padding-bottom: 5px;
+}
+
+/* Page Styling */
+div {
+  text-align: center;
+}
+
+h1 {
+  margin-top: 60px;
+  color: #222;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
