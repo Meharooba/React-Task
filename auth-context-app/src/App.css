@@ -1,0 +1,129 @@
+/* Main application layout */
+
+.app {
+  min-height: 100vh;
+}
+
+/* Smooth transitions */
+
+button,
+input {
+  transition: all 0.3s ease;
+}
+
+/* Headings */
+
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* Dashboard welcome text */
+
+.dashboard-card h1 {
+  letter-spacing: -1px;
+}
+
+/* Login heading */
+
+.login-card h1 {
+  letter-spacing: -1px;
+}
+
+/* Button hover */
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Input focus */
+
+input:focus {
+  outline: none;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 26px;
+  }
+}
+
+/* Dashboard Layout */
+
+.dashboard-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.dashboard-card {
+  width: 500px;
+  max-width: 100%;
+  padding: 45px 35px;
+  background: white;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Success Icon */
+
+.dashboard-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #16a34a;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+/* Dashboard Heading */
+
+.dashboard-card h1 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+/* Dashboard Text */
+
+.dashboard-card p {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* Logout Button */
+
+.dashboard-card button {
+  padding: 13px 35px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dashboard-card button:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(239, 68, 68, 0.2);
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+  .dashboard-card {
+    padding: 30px 20px;
+  }
+}
